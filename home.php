@@ -7,7 +7,7 @@ include '../partials/header.php';
 <p>Produtos com preço abaixo de R$ 100,00</p>
 
 <?php
-// Só os produtos baratos = destaques
+
 $sql = "SELECT p.*, c.nome AS categoria_nome 
         FROM produtos p 
         LEFT JOIN categoria c ON p.categoria_id = c.id 
