@@ -1,7 +1,6 @@
 <?php
 require(__DIR__ . '/../db/conexao.php');
 
-// Se abrir direto, volta pro cadastro
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header("Location: cadastro_cliente.php");
     exit;
