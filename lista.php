@@ -7,9 +7,8 @@
 
 <h2 style="text-align:center;">Nossos Produtos</h2>
 
-<!-- LUPINHA E FILTRO -->
 <form method="GET" style="text-align:center; margin-bottom:20px;">
-  <input type="text" name="busca" placeholder="🔍 Buscar produto..." value="<?php echo $_GET['busca'] ?? ''; ?>" style="padding:8px; width:250px; border-radius:5px; border:1px solid #ccc;">
+  <input type="text" name="busca" placeholder= Buscar produto..." value="<?php echo $_GET['busca'] ?? ''; ?>" style="padding:8px; width:250px; border-radius:5px; border:1px solid #ccc;">
   <button type="submit" style="padding:8px 15px; background:#1a1a3a; color:white; border:none; border-radius:5px; cursor:pointer;">Buscar</button>
 </form>
 
